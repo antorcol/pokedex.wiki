@@ -29,11 +29,13 @@ I found that with V2, there are multiple descendants, so I had to handle that.
 ![Evolutions Screen](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-evos-02.png)
 ***
 For speed, I did a number of time saving things. I pull the description early (on click from the main screen), and cache each Pokemon. When a Pokemon is cached, I change the background colors, and enable filtering on the cached.
+
 ![Cached on Home Screen](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-Cached.png)
+
 ![Cached Filtered](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-cache-filter.png)
 ***
 As you can see from the previous image, I also enable favorites. You can mark a Pokemon as favorite without downloading it, and filter on your favs.
-![Cached Filtered](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-favs-filter.png)
+![Cached Filtered](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/Pokedex-favs-filter.png)
 ***
 That's it. There's a couple of interesting things behind the scenes that I had to do to get things to work. I'll defer that until another time. Enjoy.
 
