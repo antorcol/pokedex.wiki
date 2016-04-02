@@ -11,7 +11,7 @@ Home screen is Alpha list of CSV-retrieved Pokemon:
 ![Home Screen](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-Home-01.png)
 ***
 Search with the top bar:
-![Home Screen with Search](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-Seach.png)
+![Home Screen with Search](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/Pokedex-Seach.png)
 ***
 I chose to put the stats and abilities on the same segment (there's a max of 3 abilities, and a known number of basic stats -- this was the easy panel).
 ![Stats Screen](https://github.com/antorcol/pokedex/blob/master/GitHub-Wiki-Graphics/PokeDex-Stats.png)
